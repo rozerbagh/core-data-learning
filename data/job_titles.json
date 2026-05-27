@@ -1,0 +1,326 @@
+[
+  {
+    "id": "cda66360-0c38-422d-a29a-4e643ff576f0",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "job_title_code": "JT-HR",
+    "job_title_name": "HR Executive",
+    "description": "HR Executive role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "8dc77cab-c8e8-4848-9edb-30a7d4ddda3d",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "job_title_code": "JT-PA",
+    "job_title_name": "Payroll Administrator",
+    "description": "Payroll Administrator role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "e4d19e63-801d-4c76-872c-23dfd5a5bd95",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "job_title_code": "JT-PM",
+    "job_title_name": "Product Manager",
+    "description": "Product Manager role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "18e96e36-3f13-4b0f-a353-c576e535d1b0",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "job_title_code": "JT-PO",
+    "job_title_name": "Product Owner",
+    "description": "Product Owner role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "f4bf4942-cd9f-4152-938b-35627f027599",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "job_title_code": "JT-QA",
+    "job_title_name": "QA Engineer",
+    "description": "QA Engineer role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "9d478206-d56f-4257-a69c-eac3208c1c10",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "job_title_code": "JT-QAL",
+    "job_title_name": "QA Lead",
+    "description": "QA Lead role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "afd80a4c-c12e-406c-a453-3d46e0d867d9",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "job_title_code": "JT-BE",
+    "job_title_name": "Backend Engineer",
+    "description": "Backend Engineer role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "843202a4-9e1c-4b18-a54f-479dbf92e5b6",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "job_title_code": "JT-FE",
+    "job_title_name": "Frontend Engineer",
+    "description": "Frontend Engineer role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "1fca860c-14ec-4800-a52f-4d26de498214",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "job_title_code": "JT-FIN",
+    "job_title_name": "Finance Executive",
+    "description": "Finance Executive role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "37ee8f75-3646-4f41-a8ae-52512857efa3",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "job_title_code": "JT-OPS",
+    "job_title_name": "Operations Executive",
+    "description": "Operations Executive role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "c313a0d1-a4ff-4654-9bbf-270496c6ea7b",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "job_title_code": "JT-SA",
+    "job_title_name": "Sales Associate",
+    "description": "Sales Associate role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "df1c3d2a-68cc-4b71-ac44-7d5ec8d3ca11",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "job_title_code": "JT-SM",
+    "job_title_name": "Sales Manager",
+    "description": "Sales Manager role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "a8f1ea90-e53b-4dd0-8437-a6a9648d85c5",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "job_title_code": "JT-HR",
+    "job_title_name": "HR Executive",
+    "description": "HR Executive role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "10968b34-5739-4868-9974-d0f1585795ce",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "job_title_code": "JT-PA",
+    "job_title_name": "Payroll Administrator",
+    "description": "Payroll Administrator role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "e45dcfe5-d289-41f6-ba9e-8d5f0ba30ea6",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "job_title_code": "JT-PM",
+    "job_title_name": "Product Manager",
+    "description": "Product Manager role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "fe7b590f-bfae-48ca-96e2-8cd3369c842d",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "job_title_code": "JT-PO",
+    "job_title_name": "Product Owner",
+    "description": "Product Owner role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "ace54d7d-b0b2-4f34-8e08-6c65eaface27",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "job_title_code": "JT-QA",
+    "job_title_name": "QA Engineer",
+    "description": "QA Engineer role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "3213f308-e051-4bb3-8919-0c30ce71482f",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "job_title_code": "JT-QAL",
+    "job_title_name": "QA Lead",
+    "description": "QA Lead role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "39eefce1-4f21-4cee-b757-a2d16eb083c7",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "job_title_code": "JT-BE",
+    "job_title_name": "Backend Engineer",
+    "description": "Backend Engineer role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "3067a813-91e5-48e3-9de8-4992a15df80d",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "job_title_code": "JT-FE",
+    "job_title_name": "Frontend Engineer",
+    "description": "Frontend Engineer role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "c3a551e8-6254-43da-b1a1-769f893bbf2f",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "job_title_code": "JT-FIN",
+    "job_title_name": "Finance Executive",
+    "description": "Finance Executive role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "7159875a-2946-41a7-9298-53cc4333d6b6",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "job_title_code": "JT-OPS",
+    "job_title_name": "Operations Executive",
+    "description": "Operations Executive role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "b88c6742-1528-4159-9132-9c0190975ba3",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "job_title_code": "JT-SA",
+    "job_title_name": "Sales Associate",
+    "description": "Sales Associate role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "57be42e2-ad90-41b8-a875-2983f22006e1",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "job_title_code": "JT-SM",
+    "job_title_name": "Sales Manager",
+    "description": "Sales Manager role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "bfb5e4da-0bb3-47c4-b5ce-27316378d280",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "job_title_code": "JT-HR",
+    "job_title_name": "HR Executive",
+    "description": "HR Executive role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "71c5f9e8-1658-48d2-944a-2694738a9ea2",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "job_title_code": "JT-PA",
+    "job_title_name": "Payroll Administrator",
+    "description": "Payroll Administrator role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "066d7ab8-0b76-4f6b-9523-cf4f10654228",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "job_title_code": "JT-PM",
+    "job_title_name": "Product Manager",
+    "description": "Product Manager role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "ffce74f6-4d29-4669-96cd-69779bda9903",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "job_title_code": "JT-PO",
+    "job_title_name": "Product Owner",
+    "description": "Product Owner role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "3e759dd4-7c44-407c-87bf-7cdfa97aad60",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "job_title_code": "JT-QA",
+    "job_title_name": "QA Engineer",
+    "description": "QA Engineer role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "145e253f-be08-44b4-b663-c88e753337f1",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "job_title_code": "JT-QAL",
+    "job_title_name": "QA Lead",
+    "description": "QA Lead role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "264cd6ed-ab24-4488-94ae-b83d5db646fc",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "job_title_code": "JT-BE",
+    "job_title_name": "Backend Engineer",
+    "description": "Backend Engineer role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "57cba8d8-5cda-4e4b-a327-6727049796b2",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "job_title_code": "JT-FE",
+    "job_title_name": "Frontend Engineer",
+    "description": "Frontend Engineer role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "c4360c08-14da-4e33-8fd3-3df2f36ab2d6",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "job_title_code": "JT-FIN",
+    "job_title_name": "Finance Executive",
+    "description": "Finance Executive role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "d0afa81d-90f0-416d-addf-bf48457fea2e",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "job_title_code": "JT-OPS",
+    "job_title_name": "Operations Executive",
+    "description": "Operations Executive role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "b9344c27-9b0d-4a62-8eeb-87d0c47462a5",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "job_title_code": "JT-SA",
+    "job_title_name": "Sales Associate",
+    "description": "Sales Associate role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "49ae2cfe-57bf-467b-b649-757d07e4031c",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "job_title_code": "JT-SM",
+    "job_title_name": "Sales Manager",
+    "description": "Sales Manager role",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  }
+]

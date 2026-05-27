@@ -1,0 +1,11 @@
+[
+  {
+    "id": "681ef9d7-90fa-4460-a915-72d670c2ce73",
+    "country_code": "SG",
+    "holiday_year": 2026,
+    "set_code": "SG_PUBLIC_HOLIDAYS_2026",
+    "holiday_set_name": "SG_PUBLIC_HOLIDAYS_2026",
+    "minimum_required_holidays": 11,
+    "allow_company_specific_holidays": true
+  }
+]

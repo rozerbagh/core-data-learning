@@ -1,0 +1,218 @@
+[
+  {
+    "id": "42ceb478-ae21-4616-a969-8a70d9e5f64c",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "department_code": "D-HR",
+    "department_name": "Human Resources",
+    "description": "Human Resources department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "ce403f2c-e46d-4498-8588-90538d9c9dc5",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "department_code": "D-ENG",
+    "department_name": "Engineering",
+    "description": "Engineering department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "95e0cd88-0bc8-40c8-97f0-e7d6ef358491",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "department_code": "D-PROD",
+    "department_name": "Product",
+    "description": "Product department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "d11c5a76-4f58-47f4-a8ba-438acea8800e",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "department_code": "D-FIN",
+    "department_name": "Finance",
+    "description": "Finance department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "6c18c421-842a-4c3f-b382-7f1475330ee5",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "department_code": "D-SALES",
+    "department_name": "Sales",
+    "description": "Sales department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "e9ae55f1-60b0-4180-a4fc-df62610d082b",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "department_code": "D-OPS",
+    "department_name": "Operations",
+    "description": "Operations department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "588ef7e1-a7bd-48ab-80af-5a2ee1901f2b",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "department_code": "D-CS",
+    "department_name": "Customer Success",
+    "description": "Customer Success department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "925c3dcc-f2ab-4ca8-8258-82263b1d42b3",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "department_code": "D-MKT",
+    "department_name": "Marketing",
+    "description": "Marketing department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "c28b1a73-8ef3-4e08-9d7b-8b4d8e1932df",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "department_code": "D-HR",
+    "department_name": "Human Resources",
+    "description": "Human Resources department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "aebf9bf7-d3d1-462c-bc36-09249f81d622",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "department_code": "D-ENG",
+    "department_name": "Engineering",
+    "description": "Engineering department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "9ed6908c-cd51-40a8-baf1-f2415613be3b",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "department_code": "D-PROD",
+    "department_name": "Product",
+    "description": "Product department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "b9b834ea-d842-4c53-ab75-738041b231c5",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "department_code": "D-FIN",
+    "department_name": "Finance",
+    "description": "Finance department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "4bbbe9f3-0275-4ea3-83ca-c0a797492eaf",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "department_code": "D-SALES",
+    "department_name": "Sales",
+    "description": "Sales department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "49b589ff-9673-43f8-8824-03197148f065",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "department_code": "D-OPS",
+    "department_name": "Operations",
+    "description": "Operations department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "c1035cec-4cb1-49b9-89fb-28e94cd7d719",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "department_code": "D-CS",
+    "department_name": "Customer Success",
+    "description": "Customer Success department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "c50851c7-9b45-48e3-9f04-d6db86bbcdd8",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "department_code": "D-MKT",
+    "department_name": "Marketing",
+    "description": "Marketing department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "9ff3c627-44aa-4a6b-be56-930364d6ca93",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "department_code": "D-HR",
+    "department_name": "Human Resources",
+    "description": "Human Resources department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "c93f277d-c4be-4ca5-a621-370bd0c7e210",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "department_code": "D-ENG",
+    "department_name": "Engineering",
+    "description": "Engineering department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "a5e1bd61-8545-44ef-acd1-4cd6fcab4728",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "department_code": "D-PROD",
+    "department_name": "Product",
+    "description": "Product department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "47882092-2e0c-4fdf-babb-5c82623fdde9",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "department_code": "D-FIN",
+    "department_name": "Finance",
+    "description": "Finance department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "dd45e40d-8d5e-4461-a59f-7ecacdefea3c",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "department_code": "D-SALES",
+    "department_name": "Sales",
+    "description": "Sales department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "ea52243b-149b-4ec4-9222-4d9c4a48d667",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "department_code": "D-OPS",
+    "department_name": "Operations",
+    "description": "Operations department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "ebb2b104-1ef9-4be6-9a1e-5a487caa6e50",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "department_code": "D-CS",
+    "department_name": "Customer Success",
+    "description": "Customer Success department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "cf407c50-89c9-4a1b-b549-2ed2347d8392",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "department_code": "D-MKT",
+    "department_name": "Marketing",
+    "description": "Marketing department",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  }
+]

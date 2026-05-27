@@ -1,0 +1,182 @@
+[
+  {
+    "id": "6a56a877-eec9-4e1c-9006-2da6f8aa47e5",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "grade_code": "G1",
+    "grade_name": "Junior",
+    "grade_rank": 1,
+    "description": "Junior grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "b20c14d6-2b2b-431d-aa84-92a91370e8d7",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "grade_code": "G2",
+    "grade_name": "Associate",
+    "grade_rank": 2,
+    "description": "Associate grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "c35bd2f8-f63f-493d-ab5d-ef786c35fd25",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "grade_code": "G3",
+    "grade_name": "Senior",
+    "grade_rank": 3,
+    "description": "Senior grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "2410d7b6-4d2a-433c-8959-804cb232fcce",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "grade_code": "G4",
+    "grade_name": "Lead",
+    "grade_rank": 4,
+    "description": "Lead grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "10dd0bfe-74a7-4397-a303-03fb97252478",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "grade_code": "G5",
+    "grade_name": "Manager",
+    "grade_rank": 5,
+    "description": "Manager grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "cf286753-2111-404a-8e6c-5dfd84eaa33d",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "grade_code": "G6",
+    "grade_name": "Director",
+    "grade_rank": 6,
+    "description": "Director grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "7fb58950-2108-4927-8e53-aee0f3ea8004",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "grade_code": "G1",
+    "grade_name": "Junior",
+    "grade_rank": 1,
+    "description": "Junior grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "cf2f768a-3889-4ce0-b11e-a616b98b3eed",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "grade_code": "G2",
+    "grade_name": "Associate",
+    "grade_rank": 2,
+    "description": "Associate grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "b928b519-e5ca-44d8-86cf-2268a5ebafa2",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "grade_code": "G3",
+    "grade_name": "Senior",
+    "grade_rank": 3,
+    "description": "Senior grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "1cde6744-8f27-4d2d-a15d-08caf1228eb0",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "grade_code": "G4",
+    "grade_name": "Lead",
+    "grade_rank": 4,
+    "description": "Lead grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "703ab6c6-ccc7-4dc8-bdfa-1b31ae216ce0",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "grade_code": "G5",
+    "grade_name": "Manager",
+    "grade_rank": 5,
+    "description": "Manager grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "8bc43a5f-2e88-493f-af02-dd9d51a3e1ba",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "grade_code": "G6",
+    "grade_name": "Director",
+    "grade_rank": 6,
+    "description": "Director grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "8fc240e8-6942-4af3-b1bb-01f3f58e92dd",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "grade_code": "G1",
+    "grade_name": "Junior",
+    "grade_rank": 1,
+    "description": "Junior grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "f3bc4bd6-2b98-4a62-86c1-3fa879bfcc79",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "grade_code": "G2",
+    "grade_name": "Associate",
+    "grade_rank": 2,
+    "description": "Associate grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "78130ecb-6a5f-40b6-a344-f80d7b13e6f2",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "grade_code": "G3",
+    "grade_name": "Senior",
+    "grade_rank": 3,
+    "description": "Senior grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "d177128c-918c-49a6-bd46-2cfc9f9ce686",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "grade_code": "G4",
+    "grade_name": "Lead",
+    "grade_rank": 4,
+    "description": "Lead grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "de0c8462-e45e-451d-b2e3-56a8d67a0eed",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "grade_code": "G5",
+    "grade_name": "Manager",
+    "grade_rank": 5,
+    "description": "Manager grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "b780a05e-8a59-46b0-91d7-3305cdfec33b",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "grade_code": "G6",
+    "grade_name": "Director",
+    "grade_rank": 6,
+    "description": "Director grade",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  }
+]

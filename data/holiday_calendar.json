@@ -1,0 +1,112 @@
+[
+  {
+    "id": "f9c72f94-3a65-4d97-9cc6-00175c89a0f0",
+    "country_holiday_set_id": "681ef9d7-90fa-4460-a915-72d670c2ce73",
+    "holiday_name": "New Year's Day",
+    "holiday_unique_id": "NEW_YEAR",
+    "holiday_type": "MANDATORY",
+    "holiday_date": "2026-01-01",
+    "holiday_source": "SG_PUBLIC_HOLIDAYS_2026",
+    "holiday_notes": "SG_PUBLIC_HOLIDAYS_2026"
+  },
+  {
+    "id": "90fc4b61-d181-40ac-96e6-b787e45a75c6",
+    "country_holiday_set_id": "681ef9d7-90fa-4460-a915-72d670c2ce73",
+    "holiday_name": "Chinese New Year",
+    "holiday_unique_id": "CNY_1",
+    "holiday_type": "MANDATORY",
+    "holiday_date": "2026-02-17",
+    "holiday_source": "SG_PUBLIC_HOLIDAYS_2026",
+    "holiday_notes": "SG_PUBLIC_HOLIDAYS_2026"
+  },
+  {
+    "id": "ef8c5077-8935-4638-9207-6627ae7f3e09",
+    "country_holiday_set_id": "681ef9d7-90fa-4460-a915-72d670c2ce73",
+    "holiday_name": "Chinese New Year Holiday",
+    "holiday_unique_id": "CNY_2",
+    "holiday_type": "MANDATORY",
+    "holiday_date": "2026-02-18",
+    "holiday_source": "SG_PUBLIC_HOLIDAYS_2026",
+    "holiday_notes": "SG_PUBLIC_HOLIDAYS_2026"
+  },
+  {
+    "id": "683d9e4f-c194-4b7c-ae8f-9ce4018285d8",
+    "country_holiday_set_id": "681ef9d7-90fa-4460-a915-72d670c2ce73",
+    "holiday_name": "Hari Raya Puasa",
+    "holiday_unique_id": "HRP",
+    "holiday_type": "MANDATORY",
+    "holiday_date": "2026-03-21",
+    "holiday_source": "SG_PUBLIC_HOLIDAYS_2026",
+    "holiday_notes": "SG_PUBLIC_HOLIDAYS_2026"
+  },
+  {
+    "id": "8668f8bf-0665-4dc1-8f1d-815200039c87",
+    "country_holiday_set_id": "681ef9d7-90fa-4460-a915-72d670c2ce73",
+    "holiday_name": "Good Friday",
+    "holiday_unique_id": "GOOD_FRIDAY",
+    "holiday_type": "MANDATORY",
+    "holiday_date": "2026-04-03",
+    "holiday_source": "SG_PUBLIC_HOLIDAYS_2026",
+    "holiday_notes": "SG_PUBLIC_HOLIDAYS_2026"
+  },
+  {
+    "id": "d6bfec09-f89b-4a8c-a5d3-e1e1bde818d9",
+    "country_holiday_set_id": "681ef9d7-90fa-4460-a915-72d670c2ce73",
+    "holiday_name": "Labour Day",
+    "holiday_unique_id": "LABOUR_DAY",
+    "holiday_type": "MANDATORY",
+    "holiday_date": "2026-05-01",
+    "holiday_source": "SG_PUBLIC_HOLIDAYS_2026",
+    "holiday_notes": "SG_PUBLIC_HOLIDAYS_2026"
+  },
+  {
+    "id": "8bfd2088-11d8-4a4f-af2d-206ac82fe835",
+    "country_holiday_set_id": "681ef9d7-90fa-4460-a915-72d670c2ce73",
+    "holiday_name": "Vesak Day",
+    "holiday_unique_id": "VESAK",
+    "holiday_type": "MANDATORY",
+    "holiday_date": "2026-05-31",
+    "holiday_source": "SG_PUBLIC_HOLIDAYS_2026",
+    "holiday_notes": "SG_PUBLIC_HOLIDAYS_2026"
+  },
+  {
+    "id": "958d47db-4add-47aa-b757-51c8f7a2e679",
+    "country_holiday_set_id": "681ef9d7-90fa-4460-a915-72d670c2ce73",
+    "holiday_name": "National Day",
+    "holiday_unique_id": "NATIONAL_DAY",
+    "holiday_type": "MANDATORY",
+    "holiday_date": "2026-08-09",
+    "holiday_source": "SG_PUBLIC_HOLIDAYS_2026",
+    "holiday_notes": "SG_PUBLIC_HOLIDAYS_2026"
+  },
+  {
+    "id": "c78545c5-db7b-4871-9e2d-f91f3780d843",
+    "country_holiday_set_id": "681ef9d7-90fa-4460-a915-72d670c2ce73",
+    "holiday_name": "National Day Holiday",
+    "holiday_unique_id": "NATIONAL_DAY_H",
+    "holiday_type": "MANDATORY",
+    "holiday_date": "2026-08-10",
+    "holiday_source": "SG_PUBLIC_HOLIDAYS_2026",
+    "holiday_notes": "SG_PUBLIC_HOLIDAYS_2026"
+  },
+  {
+    "id": "1da802ce-9e32-4b0e-b5d9-b033820ba9d1",
+    "country_holiday_set_id": "681ef9d7-90fa-4460-a915-72d670c2ce73",
+    "holiday_name": "Deepavali",
+    "holiday_unique_id": "DEEPAVALI",
+    "holiday_type": "MANDATORY",
+    "holiday_date": "2026-11-08",
+    "holiday_source": "SG_PUBLIC_HOLIDAYS_2026",
+    "holiday_notes": "SG_PUBLIC_HOLIDAYS_2026"
+  },
+  {
+    "id": "087cd60e-6ff3-44d6-81ab-098d24fefc87",
+    "country_holiday_set_id": "681ef9d7-90fa-4460-a915-72d670c2ce73",
+    "holiday_name": "Christmas Day",
+    "holiday_unique_id": "CHRISTMAS",
+    "holiday_type": "MANDATORY",
+    "holiday_date": "2026-12-25",
+    "holiday_source": "SG_PUBLIC_HOLIDAYS_2026",
+    "holiday_notes": "SG_PUBLIC_HOLIDAYS_2026"
+  }
+]

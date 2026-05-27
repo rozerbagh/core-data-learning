@@ -9,3 +9,5 @@ def create_app(title: str = "Core Data Layer API") -> FastAPI:
 
 # Default shared app instance for simple imports.
 app = create_app()
+
+

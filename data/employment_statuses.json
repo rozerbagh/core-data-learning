@@ -1,0 +1,182 @@
+[
+  {
+    "id": "bfe6c4a2-15d7-4f7d-848c-bddf50a8b3b6",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "status_name": "Active",
+    "status_category": "WORKING",
+    "description": "Active status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "5fbedf0c-563f-4609-94c1-139dfe753593",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "status_name": "Onboarding",
+    "status_category": "PRE_WORK",
+    "description": "Onboarding status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "1f9bd99f-6f24-47d2-a356-4e2b8647f055",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "status_name": "Offboarding",
+    "status_category": "EXIT",
+    "description": "Offboarding status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "46637dd8-0fb0-46cb-807b-72cda9b75d2f",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "status_name": "Inactive",
+    "status_category": "LEFT",
+    "description": "Inactive status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "970f1f8b-2075-484d-9b6d-3ea9bd99ac9d",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "status_name": "Suspended",
+    "status_category": "NON_WORKING",
+    "description": "Suspended status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "012dd918-8ee3-4507-9a7d-076f804ba8e3",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "status_name": "On Leave",
+    "status_category": "NON_WORKING",
+    "description": "On Leave status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "a4183b7a-9e6c-48d5-b036-dc15039a3143",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "status_name": "Active",
+    "status_category": "WORKING",
+    "description": "Active status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "3ff13223-897d-4dbb-84a0-4bb356cc0aeb",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "status_name": "Onboarding",
+    "status_category": "PRE_WORK",
+    "description": "Onboarding status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "588f24a5-9fe6-48c7-ba21-e960d160429f",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "status_name": "Offboarding",
+    "status_category": "EXIT",
+    "description": "Offboarding status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "7fdd0320-f6e7-4d0c-ba80-ba28a0e0ad88",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "status_name": "Inactive",
+    "status_category": "LEFT",
+    "description": "Inactive status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "255adf01-ff3e-49e2-8c6a-cdac69142bf8",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "status_name": "Suspended",
+    "status_category": "NON_WORKING",
+    "description": "Suspended status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "e68a55da-664d-470d-8176-8834588ad23a",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "status_name": "On Leave",
+    "status_category": "NON_WORKING",
+    "description": "On Leave status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "9dadc40c-c70b-44f1-a254-ffaa0e7db8a5",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "status_name": "Active",
+    "status_category": "WORKING",
+    "description": "Active status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "6d4a5fe0-8a4c-4e1f-ad9a-ba3b877a88d9",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "status_name": "Onboarding",
+    "status_category": "PRE_WORK",
+    "description": "Onboarding status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "4de21759-34c8-467c-8af4-8e3f24e4bd0b",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "status_name": "Offboarding",
+    "status_category": "EXIT",
+    "description": "Offboarding status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "be776368-5897-4926-a662-4b2102a59791",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "status_name": "Inactive",
+    "status_category": "LEFT",
+    "description": "Inactive status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "8e305805-f229-4758-8445-e40d6e7053f6",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "status_name": "Suspended",
+    "status_category": "NON_WORKING",
+    "description": "Suspended status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  },
+  {
+    "id": "381ae12b-19b1-47ad-8747-ca2a7127cd06",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "status_name": "On Leave",
+    "status_category": "NON_WORKING",
+    "description": "On Leave status",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "is_active": true
+  }
+]

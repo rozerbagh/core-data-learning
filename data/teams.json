@@ -1,0 +1,218 @@
+[
+  {
+    "id": "705f63e3-e16a-4067-b8ee-e53a7165752a",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "team_code": "T-PAY",
+    "team_name": "Payroll Team",
+    "description": "Payroll Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "a6c7aefc-4e16-452c-ab69-886c41ba574e",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "team_code": "T-HRIS",
+    "team_name": "HRIS Team",
+    "description": "HRIS Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "6a11bcbc-bd98-4701-89c2-886e779add9f",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "team_code": "T-PROD",
+    "team_name": "Product Team",
+    "description": "Product Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "0922318b-0ce9-4eba-9806-8b171b413454",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "team_code": "T-QA",
+    "team_name": "QA Team",
+    "description": "QA Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "33839fc0-73b5-4b63-af71-27d1fdc37a33",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "team_code": "T-FIN",
+    "team_name": "Finance Team",
+    "description": "Finance Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "7bbc17cb-7c27-42f5-80d8-0ef40d3a2288",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "team_code": "T-ENG",
+    "team_name": "Engineering Team",
+    "description": "Engineering Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "43d86442-c02a-44c0-912c-63d2e6ff0400",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "team_code": "T-SALES",
+    "team_name": "Sales Team",
+    "description": "Sales Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "54f00715-8616-4539-832d-7fe6349a16eb",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "team_code": "T-OPS",
+    "team_name": "Operations Team",
+    "description": "Operations Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "597b8d8c-25f8-4dfa-9112-22436f1788e0",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "team_code": "T-PAY",
+    "team_name": "Payroll Team",
+    "description": "Payroll Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "3e5cee4d-e1f1-40da-b5d6-db40cf190a42",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "team_code": "T-HRIS",
+    "team_name": "HRIS Team",
+    "description": "HRIS Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "31ed51c1-0049-4fe8-8fc9-943f40714eea",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "team_code": "T-PROD",
+    "team_name": "Product Team",
+    "description": "Product Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "d3e6fc9b-dd4e-4a76-b90b-4621dc3b35e5",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "team_code": "T-QA",
+    "team_name": "QA Team",
+    "description": "QA Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "9d1e4b45-e124-4ce3-8890-24b57dc945c7",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "team_code": "T-FIN",
+    "team_name": "Finance Team",
+    "description": "Finance Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "f13632b8-0e20-4117-9800-366fc1bde587",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "team_code": "T-ENG",
+    "team_name": "Engineering Team",
+    "description": "Engineering Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "97f9fc62-1129-466c-b056-3c9cfcf0a060",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "team_code": "T-SALES",
+    "team_name": "Sales Team",
+    "description": "Sales Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "9dfc1cd5-f60f-4acb-acfc-9af3ad417923",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "team_code": "T-OPS",
+    "team_name": "Operations Team",
+    "description": "Operations Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "c4aec4af-9d45-468d-aef5-73a9e53f2978",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "team_code": "T-PAY",
+    "team_name": "Payroll Team",
+    "description": "Payroll Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "3bd76d6b-e5b9-4da3-b858-ea75a334f7cb",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "team_code": "T-HRIS",
+    "team_name": "HRIS Team",
+    "description": "HRIS Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "53747fcb-dbac-4766-a26e-3dc73c0729f3",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "team_code": "T-PROD",
+    "team_name": "Product Team",
+    "description": "Product Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "1c2a1f33-2647-493c-ba4f-6741e4682827",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "team_code": "T-QA",
+    "team_name": "QA Team",
+    "description": "QA Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "dfbe4620-5e6c-4dac-ae6f-af345cd7fc6b",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "team_code": "T-FIN",
+    "team_name": "Finance Team",
+    "description": "Finance Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "05a5fbfd-3442-4c6a-86e9-f5759b8b5043",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "team_code": "T-ENG",
+    "team_name": "Engineering Team",
+    "description": "Engineering Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "3979a6e9-1a99-4558-8988-b6128ef8fde0",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "team_code": "T-SALES",
+    "team_name": "Sales Team",
+    "description": "Sales Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "c89d4858-986f-43a3-a861-36f71675bd44",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "team_code": "T-OPS",
+    "team_name": "Operations Team",
+    "description": "Operations Team",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  }
+]

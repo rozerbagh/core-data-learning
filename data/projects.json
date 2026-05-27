@@ -1,0 +1,194 @@
+[
+  {
+    "id": "2bff9627-feee-47fd-a20a-fd64b517fd05",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "project_code": "PRJ-HR-CORE",
+    "project_name": "HR Core",
+    "description": "HR Core project",
+    "is_active": true
+  },
+  {
+    "id": "00f2941b-00a1-403f-b7e6-b1679366de7c",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "project_code": "PRJ-PAYROLL",
+    "project_name": "Payroll Engine",
+    "description": "Payroll Engine project",
+    "is_active": true
+  },
+  {
+    "id": "8aea4150-e953-473f-b877-405527b2fad0",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "project_code": "PRJ-AUTO",
+    "project_name": "Automation",
+    "description": "Automation project",
+    "is_active": true
+  },
+  {
+    "id": "d60ce00f-b6ae-489a-83c8-c8a2bd49f0ab",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "project_code": "PRJ-INTG",
+    "project_name": "Integrations",
+    "description": "Integrations project",
+    "is_active": true
+  },
+  {
+    "id": "acdc7a59-3a6a-4664-8d3a-4539882af9ab",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "project_code": "PRJ-ESS",
+    "project_name": "ESS Experience",
+    "description": "ESS Experience project",
+    "is_active": true
+  },
+  {
+    "id": "4320c8ad-7c7c-4d59-86b2-decb34817599",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "project_code": "PRJ-COMP",
+    "project_name": "Compliance",
+    "description": "Compliance project",
+    "is_active": true
+  },
+  {
+    "id": "27cacb6f-f63e-44d3-8682-ee5ec2fcfad0",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "project_code": "PRJ-REPORT",
+    "project_name": "Reports",
+    "description": "Reports project",
+    "is_active": true
+  },
+  {
+    "id": "028fc505-89f7-4d79-a7a9-c16289cd160a",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "project_code": "PRJ-PAYMENT",
+    "project_name": "Payments",
+    "description": "Payments project",
+    "is_active": true
+  },
+  {
+    "id": "280764a7-f27f-4a9a-977f-f859d7f69f7e",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "project_code": "PRJ-HR-CORE",
+    "project_name": "HR Core",
+    "description": "HR Core project",
+    "is_active": true
+  },
+  {
+    "id": "4e38cfdc-efc0-439f-852e-f0e074f66d91",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "project_code": "PRJ-PAYROLL",
+    "project_name": "Payroll Engine",
+    "description": "Payroll Engine project",
+    "is_active": true
+  },
+  {
+    "id": "02baa3a4-bc6d-4321-951f-d0ab85e97529",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "project_code": "PRJ-AUTO",
+    "project_name": "Automation",
+    "description": "Automation project",
+    "is_active": true
+  },
+  {
+    "id": "ca1596aa-042e-4e6f-9c90-6d0c0be4c320",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "project_code": "PRJ-INTG",
+    "project_name": "Integrations",
+    "description": "Integrations project",
+    "is_active": true
+  },
+  {
+    "id": "08fd5cbd-caf0-4b1e-ae36-2fcd326e1e4a",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "project_code": "PRJ-ESS",
+    "project_name": "ESS Experience",
+    "description": "ESS Experience project",
+    "is_active": true
+  },
+  {
+    "id": "d59a6c51-e4d7-4107-b897-f2fefee6ec43",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "project_code": "PRJ-COMP",
+    "project_name": "Compliance",
+    "description": "Compliance project",
+    "is_active": true
+  },
+  {
+    "id": "7bfc91f3-1d04-42d0-b6e8-decdad4debdf",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "project_code": "PRJ-REPORT",
+    "project_name": "Reports",
+    "description": "Reports project",
+    "is_active": true
+  },
+  {
+    "id": "6a2b98ce-b24c-4ef8-858c-10e1fc9c2bbe",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "project_code": "PRJ-PAYMENT",
+    "project_name": "Payments",
+    "description": "Payments project",
+    "is_active": true
+  },
+  {
+    "id": "20ce96e5-4d4e-4aed-a78a-aeefdd1762e7",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "project_code": "PRJ-HR-CORE",
+    "project_name": "HR Core",
+    "description": "HR Core project",
+    "is_active": true
+  },
+  {
+    "id": "728dd478-598c-43ca-9eb6-c103ede5e9b3",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "project_code": "PRJ-PAYROLL",
+    "project_name": "Payroll Engine",
+    "description": "Payroll Engine project",
+    "is_active": true
+  },
+  {
+    "id": "6ad270cd-6f35-42d9-9ae6-efc156792b8e",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "project_code": "PRJ-AUTO",
+    "project_name": "Automation",
+    "description": "Automation project",
+    "is_active": true
+  },
+  {
+    "id": "1f8db7cc-a629-491a-840d-0cd31722752b",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "project_code": "PRJ-INTG",
+    "project_name": "Integrations",
+    "description": "Integrations project",
+    "is_active": true
+  },
+  {
+    "id": "5c56c16e-30eb-4f2e-8fdd-a89f944d9153",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "project_code": "PRJ-ESS",
+    "project_name": "ESS Experience",
+    "description": "ESS Experience project",
+    "is_active": true
+  },
+  {
+    "id": "b3bcb076-85c8-4cf6-ab86-39ae0a6d4de5",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "project_code": "PRJ-COMP",
+    "project_name": "Compliance",
+    "description": "Compliance project",
+    "is_active": true
+  },
+  {
+    "id": "64118feb-76a3-4910-ad22-b962d314b193",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "project_code": "PRJ-REPORT",
+    "project_name": "Reports",
+    "description": "Reports project",
+    "is_active": true
+  },
+  {
+    "id": "3ce499e1-49c3-4502-9eca-48906d74b78f",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "project_code": "PRJ-PAYMENT",
+    "project_name": "Payments",
+    "description": "Payments project",
+    "is_active": true
+  }
+]

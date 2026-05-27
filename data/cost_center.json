@@ -1,0 +1,218 @@
+[
+  {
+    "id": "e6958b5e-3868-4ccf-9a55-e08e359a2a0b",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "cost_center_code": "CC-HQ",
+    "cost_center_name": "Headquarters",
+    "description": "Headquarters cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "0793a6e2-dc94-432d-acd5-434f7aad843f",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "cost_center_code": "CC-ENG",
+    "cost_center_name": "Engineering",
+    "description": "Engineering cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "a94af541-0d0d-40d4-8a2a-df4a4b64e456",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "cost_center_code": "CC-PROD",
+    "cost_center_name": "Product",
+    "description": "Product cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "94b1a288-15a3-46f4-96bf-a48a64bb9577",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "cost_center_code": "CC-FIN",
+    "cost_center_name": "Finance",
+    "description": "Finance cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "1d318951-b131-4f14-ba1a-e5cea8aada48",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "cost_center_code": "CC-SALES",
+    "cost_center_name": "Sales",
+    "description": "Sales cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "ee52ef6d-23b5-4d18-96a9-fbf00121227b",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "cost_center_code": "CC-HR",
+    "cost_center_name": "Human Resources",
+    "description": "Human Resources cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "00e032eb-5026-4ae0-9abe-194e31fe2c71",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "cost_center_code": "CC-OPS",
+    "cost_center_name": "Operations",
+    "description": "Operations cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "ee081ca5-b00e-4d2c-a017-9f794e53f1c0",
+    "legal_entity_id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "cost_center_code": "CC-CS",
+    "cost_center_name": "Customer Success",
+    "description": "Customer Success cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "cab14ea6-3c7f-445f-8c62-76013d07d63e",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "cost_center_code": "CC-HQ",
+    "cost_center_name": "Headquarters",
+    "description": "Headquarters cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "6f6faad2-d946-4763-9748-7b6ace92d3f0",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "cost_center_code": "CC-ENG",
+    "cost_center_name": "Engineering",
+    "description": "Engineering cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "b696cdf5-8762-4716-8275-9f8126064596",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "cost_center_code": "CC-PROD",
+    "cost_center_name": "Product",
+    "description": "Product cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "69933847-1695-4ea4-8188-cf8f0db339c9",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "cost_center_code": "CC-FIN",
+    "cost_center_name": "Finance",
+    "description": "Finance cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "2de64beb-5abf-4049-8845-d9c84a09545e",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "cost_center_code": "CC-SALES",
+    "cost_center_name": "Sales",
+    "description": "Sales cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "a9ef5c72-dce1-4c99-9ec9-624841ae3ba0",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "cost_center_code": "CC-HR",
+    "cost_center_name": "Human Resources",
+    "description": "Human Resources cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "176759ab-61e3-4466-97d0-acd627c58e0c",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "cost_center_code": "CC-OPS",
+    "cost_center_name": "Operations",
+    "description": "Operations cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "c50c415d-46c6-47aa-a887-b542e1996d1c",
+    "legal_entity_id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "cost_center_code": "CC-CS",
+    "cost_center_name": "Customer Success",
+    "description": "Customer Success cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "e38ded81-60b2-430e-8c94-ad4340ea3d0f",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "cost_center_code": "CC-HQ",
+    "cost_center_name": "Headquarters",
+    "description": "Headquarters cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "800887e3-49a4-40c7-a385-47de4c12c244",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "cost_center_code": "CC-ENG",
+    "cost_center_name": "Engineering",
+    "description": "Engineering cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "a5527f21-6198-4e82-8a41-d857836d5173",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "cost_center_code": "CC-PROD",
+    "cost_center_name": "Product",
+    "description": "Product cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "f9f293d2-1478-40da-bb3a-e6ae6e79708d",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "cost_center_code": "CC-FIN",
+    "cost_center_name": "Finance",
+    "description": "Finance cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "de427793-14b2-4bae-86c2-aee24b551baf",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "cost_center_code": "CC-SALES",
+    "cost_center_name": "Sales",
+    "description": "Sales cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "285251ad-cbf8-4b84-926b-22d1085605e2",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "cost_center_code": "CC-HR",
+    "cost_center_name": "Human Resources",
+    "description": "Human Resources cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "b224a501-6a6c-4adb-b068-c208a5a5dc55",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "cost_center_code": "CC-OPS",
+    "cost_center_name": "Operations",
+    "description": "Operations cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  },
+  {
+    "id": "9e99b65c-767a-400f-a1fd-d9b6a02fba3b",
+    "legal_entity_id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "cost_center_code": "CC-CS",
+    "cost_center_name": "Customer Success",
+    "description": "Customer Success cost center",
+    "effective_from": "2026-01-01",
+    "is_active": true
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "015ecacd-ab5b-4930-ba46-7deb36802753",
+    "legal_entity_name": "HeyHR Singapore Pte Ltd",
+    "company_id": "7b6b4265-c871-4084-ace9-6634c1fceef7",
+    "registration_number": "SG2026001A",
+    "country_code": "SG",
+    "state": "Singapore",
+    "timezone": "Asia/Singapore",
+    "currency_type": "SGD",
+    "verification_status": "ACTIVE",
+    "legal_entity_type": "PRIVATE_LIMITED"
+  },
+  {
+    "id": "0417b1f7-26c4-46a3-967a-a0ad78257c90",
+    "legal_entity_name": "HeyHR Services Singapore Pte Ltd",
+    "company_id": "7b6b4265-c871-4084-ace9-6634c1fceef7",
+    "registration_number": "SG2026002B",
+    "country_code": "SG",
+    "state": "Singapore",
+    "timezone": "Asia/Singapore",
+    "currency_type": "SGD",
+    "verification_status": "ACTIVE",
+    "legal_entity_type": "PRIVATE_LIMITED"
+  },
+  {
+    "id": "66d31407-9904-4f8e-876d-ab29b2759c1a",
+    "legal_entity_name": "HeyHR Payroll Ops Singapore Pte Ltd",
+    "company_id": "7b6b4265-c871-4084-ace9-6634c1fceef7",
+    "registration_number": "SG2026003C",
+    "country_code": "SG",
+    "state": "Singapore",
+    "timezone": "Asia/Singapore",
+    "currency_type": "SGD",
+    "verification_status": "ACTIVE",
+    "legal_entity_type": "PRIVATE_LIMITED"
+  }
+]

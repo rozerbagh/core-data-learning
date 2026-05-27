@@ -1,0 +1,1450 @@
+[
+  {
+    "employee": {
+      "employeeId": "da1cfbc0-b23a-4b59-a108-e6d421ab23f8",
+      "employeeCode": "SGE1005",
+      "userId": "6cf2342e-dbd6-49e0-ab00-ae745564e6b2",
+      "joiningDate": "1995-02-01T00:00:00.000Z",
+      "fullName": "Ethan Ng",
+      "preferredName": null,
+      "email": "cm@heyhr.ai",
+      "phone": "9876543210",
+      "createdAt": "2026-03-30T21:12:15.391Z",
+      "updatedAt": "2026-03-30T21:12:15.391Z",
+      "homePhone": null
+    },
+    "userProfile": {
+      "userId": "6cf2342e-dbd6-49e0-ab00-ae745564e6b2",
+      "firstName": "Chandra",
+      "lastName": "Mohan",
+      "email": "cm@heyhr.ai",
+      "phone": "9876543210",
+      "stdCode": "+91",
+      "personalEmail": null,
+      "entityName": "HeyHR Singapore Pte Ltd",
+      "dob": null,
+      "gender": null,
+      "maritalStatus": null,
+      "languagePreference": null,
+      "nationality": null
+    },
+    "address": {
+      "employeeId": "da1cfbc0-b23a-4b59-a108-e6d421ab23f8",
+      "userId": "6cf2342e-dbd6-49e0-ab00-ae745564e6b2",
+      "userAddressId": null,
+      "addressType": null,
+      "line1": null,
+      "line2": null,
+      "line3": null,
+      "line4": null,
+      "city": null,
+      "state": null,
+      "postal": null,
+      "country": null,
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "emergencyContact": {
+      "userEmergencyContactId": null,
+      "userId": "6cf2342e-dbd6-49e0-ab00-ae745564e6b2",
+      "relationship": null,
+      "relationshipCustom": null,
+      "name": null,
+      "phone": null,
+      "email": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "dependents": [],
+    "work": {
+      "employeeWorkId": "fe4ebe84-f71d-4401-822c-ae7e6e200a4c",
+      "employmentLifecycle": {
+        "employmentStatusId": null,
+        "hireDate": "2026-03-30",
+        "employmentType": null,
+        "effectiveFrom": "2024-05-09",
+        "noticeDays": null,
+        "reasonForChange": "Imported from src/JSON/data/employee_work.json",
+        "probation": {
+          "months": null,
+          "status": null
+        }
+      },
+      "jobOrgAssignment": {
+        "departmentId": "6c18c421-842a-4c3f-b382-7f1475330ee5",
+        "jobTitleId": "f4bf4942-cd9f-4152-938b-35627f027599",
+        "jobGradeId": "10dd0bfe-74a7-4397-a303-03fb97252478",
+        "primaryManagerId": null,
+        "dottedManagerIds": [],
+        "department": "Sales",
+        "jobTitle": "QA Engineer",
+        "grade": "G6",
+        "workLocation": null,
+        "primaryManager": null,
+        "dottedManagers": []
+      },
+      "costCenterProjectAllocation": [],
+      "payGroupAssignment": {
+        "payGroupName": "Monthly Payroll",
+        "cutOffDay": 0,
+        "payDayRule": "current",
+        "effectiveFrom": "2024-05-09"
+      },
+      "workCalendarAssignment": {
+        "calendarName": "Standard 6 Day Week",
+        "calendarType": "FIXED",
+        "effectiveFrom": "2024-05-09",
+        "status": "Present"
+      },
+      "holidayCalendarAssignment": null,
+      "recentChangesTimeline": [
+        {
+          "title": "Employee profile updated",
+          "actor": "System",
+          "reason": "Record synchronization",
+          "effectiveDate": "2026-03-30"
+        }
+      ]
+    },
+    "pay": {
+      "year": 2026,
+      "baseSalary": null,
+      "recurringPay": [
+        {
+          "employeeRecurringPayId": "398532a7-23b0-4e02-8071-796a6509041f",
+          "payItemName": "Housing Allowance",
+          "amount": 350,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-05-09",
+          "effectiveTo": null
+        },
+        {
+          "employeeRecurringPayId": "e462c1d4-1215-4179-8fe4-aa76e4243870",
+          "payItemName": "Meal Allowance",
+          "amount": 90,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-05-09",
+          "effectiveTo": null
+        },
+        {
+          "employeeRecurringPayId": "b8f8aca0-6aa1-457d-a1d8-75127f25ec05",
+          "payItemName": "Transport Allowance",
+          "amount": 200,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-05-09",
+          "effectiveTo": null
+        },
+        {
+          "employeeRecurringPayId": "43926d25-5396-4e93-b7ef-c04f4d8e9160",
+          "payItemName": "Basic Salary",
+          "amount": 3760,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-05-09",
+          "effectiveTo": null
+        }
+      ],
+      "recentChangesTimeline": [
+        {
+          "title": "Housing Allowance updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-05-09"
+        },
+        {
+          "title": "Meal Allowance updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-05-09"
+        },
+        {
+          "title": "Transport Allowance updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-05-09"
+        },
+        {
+          "title": "Basic Salary updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-05-09"
+        }
+      ]
+    },
+    "bank": {
+      "accounts": [
+        {
+          "bankAccountId": "6622944a-3bf8-4289-bcab-01a09bf5aacf",
+          "bankName": "DBS Bank",
+          "bankCode": "7171",
+          "branchCode": "001",
+          "accountNumberMasked": "******1467",
+          "swift": "DBSSSGSG",
+          "country": "SG",
+          "currency": "SGD",
+          "ifscCode": "",
+          "micrCode": "",
+          "cifNumber": "2LXV21",
+          "isActive": true,
+          "percentage": 100,
+          "createdAt": "2026-03-30T22:10:51.728Z",
+          "updatedAt": "2026-03-30T22:10:51.728Z"
+        }
+      ],
+      "recentChangesTimeline": [
+        {
+          "title": "Bank account active",
+          "actor": "System",
+          "reason": "DBS Bank",
+          "effectiveDate": "2026-03-30"
+        }
+      ]
+    },
+    "leave": {
+      "year": 2026,
+      "summary": {
+        "selectedYearOverview": true
+      },
+      "leaveTypes": [],
+      "leaveHistory": []
+    },
+    "claims": {
+      "year": 2026,
+      "summary": {
+        "approved": 0,
+        "pending": 0,
+        "remaining": 0
+      },
+      "claimTypes": [],
+      "claimHistory": []
+    },
+    "projects": {
+      "total": 8,
+      "items": [
+        {
+          "projectId": "028fc505-89f7-4d79-a7a9-c16289cd160a",
+          "projectCode": "PRJ-PAYMENT",
+          "projectName": "Payments",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "27cacb6f-f63e-44d3-8682-ee5ec2fcfad0",
+          "projectCode": "PRJ-REPORT",
+          "projectName": "Reports",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "4320c8ad-7c7c-4d59-86b2-decb34817599",
+          "projectCode": "PRJ-COMP",
+          "projectName": "Compliance",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "acdc7a59-3a6a-4664-8d3a-4539882af9ab",
+          "projectCode": "PRJ-ESS",
+          "projectName": "ESS Experience",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "d60ce00f-b6ae-489a-83c8-c8a2bd49f0ab",
+          "projectCode": "PRJ-INTG",
+          "projectName": "Integrations",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "8aea4150-e953-473f-b877-405527b2fad0",
+          "projectCode": "PRJ-AUTO",
+          "projectName": "Automation",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "00f2941b-00a1-403f-b7e6-b1679366de7c",
+          "projectCode": "PRJ-PAYROLL",
+          "projectName": "Payroll Engine",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "2bff9627-feee-47fd-a20a-fd64b517fd05",
+          "projectCode": "PRJ-HR-CORE",
+          "projectName": "HR Core",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        }
+      ]
+    }
+  },
+  {
+    "employee": {
+      "employeeId": "c200b6f9-983a-4c6e-9552-f4cc0346b989",
+      "employeeCode": "SGE1007",
+      "userId": "38554037-f0fc-48cc-b7a7-6a343d9cf1dd",
+      "joiningDate": "1995-02-01T00:00:00.000Z",
+      "fullName": "Gavin Koh",
+      "preferredName": null,
+      "email": "gavin.koh7@demo.heyhr.sg",
+      "phone": "+0000000000",
+      "createdAt": "2026-03-30T21:12:15.854Z",
+      "updatedAt": "2026-03-30T21:12:15.854Z",
+      "homePhone": null
+    },
+    "userProfile": {
+      "userId": "38554037-f0fc-48cc-b7a7-6a343d9cf1dd",
+      "firstName": "Gavin",
+      "lastName": "Koh",
+      "email": "gavin.koh7@demo.heyhr.sg",
+      "phone": "+0000000000",
+      "stdCode": "+65",
+      "personalEmail": null,
+      "entityName": "HeyHR Singapore Pte Ltd",
+      "dob": null,
+      "gender": "FEMALE",
+      "maritalStatus": null,
+      "languagePreference": null,
+      "nationality": null
+    },
+    "address": {
+      "employeeId": "c200b6f9-983a-4c6e-9552-f4cc0346b989",
+      "userId": "38554037-f0fc-48cc-b7a7-6a343d9cf1dd",
+      "userAddressId": null,
+      "addressType": null,
+      "line1": null,
+      "line2": null,
+      "line3": null,
+      "line4": null,
+      "city": null,
+      "state": null,
+      "postal": null,
+      "country": null,
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "emergencyContact": {
+      "userEmergencyContactId": null,
+      "userId": "38554037-f0fc-48cc-b7a7-6a343d9cf1dd",
+      "relationship": null,
+      "relationshipCustom": null,
+      "name": null,
+      "phone": null,
+      "email": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "dependents": [],
+    "work": {
+      "employeeWorkId": "b6dd5781-e869-4867-978a-a7e9744c0950",
+      "employmentLifecycle": {
+        "employmentStatusId": null,
+        "hireDate": "2026-03-30",
+        "employmentType": null,
+        "effectiveFrom": "2024-07-13",
+        "noticeDays": null,
+        "reasonForChange": "Imported from src/JSON/data/employee_work.json",
+        "probation": {
+          "months": null,
+          "status": null
+        }
+      },
+      "jobOrgAssignment": {
+        "departmentId": "588ef7e1-a7bd-48ab-80af-5a2ee1901f2b",
+        "jobTitleId": "afd80a4c-c12e-406c-a453-3d46e0d867d9",
+        "jobGradeId": "6a56a877-eec9-4e1c-9006-2da6f8aa47e5",
+        "primaryManagerId": null,
+        "dottedManagerIds": [],
+        "department": "Customer Success",
+        "jobTitle": "Backend Engineer",
+        "grade": "G6",
+        "workLocation": null,
+        "primaryManager": null,
+        "dottedManagers": []
+      },
+      "costCenterProjectAllocation": [],
+      "payGroupAssignment": {
+        "payGroupName": "Bi-Weekly Payroll",
+        "cutOffDay": 0,
+        "payDayRule": "-1",
+        "effectiveFrom": "2024-07-13"
+      },
+      "workCalendarAssignment": {
+        "calendarName": "Standard 5 Day Week",
+        "calendarType": "FIXED",
+        "effectiveFrom": "2024-07-13",
+        "status": "Present"
+      },
+      "holidayCalendarAssignment": null,
+      "recentChangesTimeline": [
+        {
+          "title": "Employee profile updated",
+          "actor": "System",
+          "reason": "Record synchronization",
+          "effectiveDate": "2026-03-30"
+        }
+      ]
+    },
+    "pay": {
+      "year": 2026,
+      "baseSalary": null,
+      "recurringPay": [
+        {
+          "employeeRecurringPayId": "f2598712-172d-4eef-8f12-d27db79ffb64",
+          "payItemName": "Meal Allowance",
+          "amount": 80,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-07-13",
+          "effectiveTo": null
+        },
+        {
+          "employeeRecurringPayId": "a953d5dc-dda5-4898-93ba-e09f7d6d6bbc",
+          "payItemName": "Transport Allowance",
+          "amount": 140,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-07-13",
+          "effectiveTo": null
+        },
+        {
+          "employeeRecurringPayId": "1eab4365-68b9-4974-be64-eaabe2c4e60e",
+          "payItemName": "Basic Salary",
+          "amount": 3890,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-07-13",
+          "effectiveTo": null
+        }
+      ],
+      "recentChangesTimeline": [
+        {
+          "title": "Meal Allowance updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-07-13"
+        },
+        {
+          "title": "Transport Allowance updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-07-13"
+        },
+        {
+          "title": "Basic Salary updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-07-13"
+        }
+      ]
+    },
+    "bank": {
+      "accounts": [
+        {
+          "bankAccountId": "3af077a7-111e-4aea-99ba-75f4ae7af5f9",
+          "bankName": "OCBC Bank",
+          "bankCode": "7339",
+          "branchCode": "001",
+          "accountNumberMasked": "******3181",
+          "swift": "DBSSSGSG",
+          "country": "SG",
+          "currency": "SGD",
+          "ifscCode": "",
+          "micrCode": "",
+          "cifNumber": "4XNNV8",
+          "isActive": true,
+          "percentage": 100,
+          "createdAt": "2026-03-30T22:10:51.728Z",
+          "updatedAt": "2026-03-30T22:10:51.728Z"
+        }
+      ],
+      "recentChangesTimeline": [
+        {
+          "title": "Bank account active",
+          "actor": "System",
+          "reason": "OCBC Bank",
+          "effectiveDate": "2026-03-30"
+        }
+      ]
+    },
+    "leave": {
+      "year": 2026,
+      "summary": {
+        "selectedYearOverview": true
+      },
+      "leaveTypes": [],
+      "leaveHistory": []
+    },
+    "claims": {
+      "year": 2026,
+      "summary": {
+        "approved": 0,
+        "pending": 0,
+        "remaining": 0
+      },
+      "claimTypes": [],
+      "claimHistory": []
+    },
+    "projects": {
+      "total": 8,
+      "items": [
+        {
+          "projectId": "028fc505-89f7-4d79-a7a9-c16289cd160a",
+          "projectCode": "PRJ-PAYMENT",
+          "projectName": "Payments",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "27cacb6f-f63e-44d3-8682-ee5ec2fcfad0",
+          "projectCode": "PRJ-REPORT",
+          "projectName": "Reports",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "4320c8ad-7c7c-4d59-86b2-decb34817599",
+          "projectCode": "PRJ-COMP",
+          "projectName": "Compliance",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "acdc7a59-3a6a-4664-8d3a-4539882af9ab",
+          "projectCode": "PRJ-ESS",
+          "projectName": "ESS Experience",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "d60ce00f-b6ae-489a-83c8-c8a2bd49f0ab",
+          "projectCode": "PRJ-INTG",
+          "projectName": "Integrations",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "8aea4150-e953-473f-b877-405527b2fad0",
+          "projectCode": "PRJ-AUTO",
+          "projectName": "Automation",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "00f2941b-00a1-403f-b7e6-b1679366de7c",
+          "projectCode": "PRJ-PAYROLL",
+          "projectName": "Payroll Engine",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "2bff9627-feee-47fd-a20a-fd64b517fd05",
+          "projectCode": "PRJ-HR-CORE",
+          "projectName": "HR Core",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        }
+      ]
+    }
+  },
+  {
+    "employee": {
+      "employeeId": "813acc4a-d583-454c-ac16-a7e8bfaee889",
+      "employeeCode": "SGE1008",
+      "userId": "37a38ee5-cddc-4417-9b62-611f5229e1cf",
+      "joiningDate": "1995-02-01T00:00:00.000Z",
+      "fullName": "Hana Goh",
+      "preferredName": null,
+      "email": "hana.goh8@demo.heyhr.sg",
+      "phone": "+0000000000",
+      "createdAt": "2026-03-30T21:12:16.084Z",
+      "updatedAt": "2026-03-30T21:12:16.084Z",
+      "homePhone": null
+    },
+    "userProfile": {
+      "userId": "37a38ee5-cddc-4417-9b62-611f5229e1cf",
+      "firstName": "Hana",
+      "lastName": "Goh",
+      "email": "hana.goh8@demo.heyhr.sg",
+      "phone": "+0000000000",
+      "stdCode": "+65",
+      "personalEmail": null,
+      "entityName": "HeyHR Singapore Pte Ltd",
+      "dob": null,
+      "gender": "MALE",
+      "maritalStatus": null,
+      "languagePreference": null,
+      "nationality": null
+    },
+    "address": {
+      "employeeId": "813acc4a-d583-454c-ac16-a7e8bfaee889",
+      "userId": "37a38ee5-cddc-4417-9b62-611f5229e1cf",
+      "userAddressId": null,
+      "addressType": null,
+      "line1": null,
+      "line2": null,
+      "line3": null,
+      "line4": null,
+      "city": null,
+      "state": null,
+      "postal": null,
+      "country": null,
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "emergencyContact": {
+      "userEmergencyContactId": null,
+      "userId": "37a38ee5-cddc-4417-9b62-611f5229e1cf",
+      "relationship": null,
+      "relationshipCustom": null,
+      "name": null,
+      "phone": null,
+      "email": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "dependents": [],
+    "work": {
+      "employeeWorkId": "cab1cd37-5deb-4fa7-8bfc-17bb9f30279a",
+      "employmentLifecycle": {
+        "employmentStatusId": null,
+        "hireDate": "2026-03-30",
+        "employmentType": null,
+        "effectiveFrom": "2025-08-15",
+        "noticeDays": null,
+        "reasonForChange": "Imported from src/JSON/data/employee_work.json",
+        "probation": {
+          "months": null,
+          "status": null
+        }
+      },
+      "jobOrgAssignment": {
+        "departmentId": "925c3dcc-f2ab-4ca8-8258-82263b1d42b3",
+        "jobTitleId": "843202a4-9e1c-4b18-a54f-479dbf92e5b6",
+        "jobGradeId": "b20c14d6-2b2b-431d-aa84-92a91370e8d7",
+        "primaryManagerId": null,
+        "dottedManagerIds": [],
+        "department": "Marketing",
+        "jobTitle": "Frontend Engineer",
+        "grade": "G6",
+        "workLocation": null,
+        "primaryManager": null,
+        "dottedManagers": []
+      },
+      "costCenterProjectAllocation": [],
+      "payGroupAssignment": {
+        "payGroupName": "Bi-Monthly Payroll",
+        "cutOffDay": 0,
+        "payDayRule": "-1",
+        "effectiveFrom": "2025-08-15"
+      },
+      "workCalendarAssignment": {
+        "calendarName": "Standard 6 Day Week",
+        "calendarType": "FIXED",
+        "effectiveFrom": "2025-08-15",
+        "status": "Present"
+      },
+      "holidayCalendarAssignment": null,
+      "recentChangesTimeline": [
+        {
+          "title": "Employee profile updated",
+          "actor": "System",
+          "reason": "Record synchronization",
+          "effectiveDate": "2026-03-30"
+        }
+      ]
+    },
+    "pay": {
+      "year": 2026,
+      "baseSalary": null,
+      "recurringPay": [
+        {
+          "employeeRecurringPayId": "8b1ad693-068d-4859-88f1-de0985a8c0b2",
+          "payItemName": "Meal Allowance",
+          "amount": 90,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2025-08-15",
+          "effectiveTo": null
+        },
+        {
+          "employeeRecurringPayId": "6b6470a3-f19c-4447-b56d-7c864216486c",
+          "payItemName": "Transport Allowance",
+          "amount": 160,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2025-08-15",
+          "effectiveTo": null
+        },
+        {
+          "employeeRecurringPayId": "2aac1346-d886-4741-b316-958764b8dfa1",
+          "payItemName": "Basic Salary",
+          "amount": 3955,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2025-08-15",
+          "effectiveTo": null
+        }
+      ],
+      "recentChangesTimeline": [
+        {
+          "title": "Meal Allowance updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2025-08-15"
+        },
+        {
+          "title": "Transport Allowance updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2025-08-15"
+        },
+        {
+          "title": "Basic Salary updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2025-08-15"
+        }
+      ]
+    },
+    "bank": {
+      "accounts": [
+        {
+          "bankAccountId": "45b63fde-a6a0-4e3b-8a8b-d3658efcf3fb",
+          "bankName": "OCBC Bank",
+          "bankCode": "7339",
+          "branchCode": "001",
+          "accountNumberMasked": "******3018",
+          "swift": "DBSSSGSG",
+          "country": "SG",
+          "currency": "SGD",
+          "ifscCode": "",
+          "micrCode": "",
+          "cifNumber": "ECG9OD",
+          "isActive": true,
+          "percentage": 100,
+          "createdAt": "2026-03-30T22:10:51.728Z",
+          "updatedAt": "2026-03-30T22:10:51.728Z"
+        }
+      ],
+      "recentChangesTimeline": [
+        {
+          "title": "Bank account active",
+          "actor": "System",
+          "reason": "OCBC Bank",
+          "effectiveDate": "2026-03-30"
+        }
+      ]
+    },
+    "leave": {
+      "year": 2026,
+      "summary": {
+        "selectedYearOverview": true
+      },
+      "leaveTypes": [],
+      "leaveHistory": []
+    },
+    "claims": {
+      "year": 2026,
+      "summary": {
+        "approved": 0,
+        "pending": 0,
+        "remaining": 0
+      },
+      "claimTypes": [],
+      "claimHistory": []
+    },
+    "projects": {
+      "total": 8,
+      "items": [
+        {
+          "projectId": "028fc505-89f7-4d79-a7a9-c16289cd160a",
+          "projectCode": "PRJ-PAYMENT",
+          "projectName": "Payments",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "27cacb6f-f63e-44d3-8682-ee5ec2fcfad0",
+          "projectCode": "PRJ-REPORT",
+          "projectName": "Reports",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "4320c8ad-7c7c-4d59-86b2-decb34817599",
+          "projectCode": "PRJ-COMP",
+          "projectName": "Compliance",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "acdc7a59-3a6a-4664-8d3a-4539882af9ab",
+          "projectCode": "PRJ-ESS",
+          "projectName": "ESS Experience",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "d60ce00f-b6ae-489a-83c8-c8a2bd49f0ab",
+          "projectCode": "PRJ-INTG",
+          "projectName": "Integrations",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "8aea4150-e953-473f-b877-405527b2fad0",
+          "projectCode": "PRJ-AUTO",
+          "projectName": "Automation",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "00f2941b-00a1-403f-b7e6-b1679366de7c",
+          "projectCode": "PRJ-PAYROLL",
+          "projectName": "Payroll Engine",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "2bff9627-feee-47fd-a20a-fd64b517fd05",
+          "projectCode": "PRJ-HR-CORE",
+          "projectName": "HR Core",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        }
+      ]
+    }
+  },
+  {
+    "employee": {
+      "employeeId": "8ed8762c-90fe-464a-b666-77b4d65a0806",
+      "employeeCode": "SGE1009",
+      "userId": "34ed52e9-eac2-4ddc-be20-e2207376c46c",
+      "joiningDate": "1995-02-01T00:00:00.000Z",
+      "fullName": "Ishan Lau",
+      "preferredName": null,
+      "email": "ishan.lau9@demo.heyhr.sg",
+      "phone": "+0000000000",
+      "createdAt": "2026-03-30T21:12:16.313Z",
+      "updatedAt": "2026-03-30T21:12:16.313Z",
+      "homePhone": null
+    },
+    "userProfile": {
+      "userId": "34ed52e9-eac2-4ddc-be20-e2207376c46c",
+      "firstName": "Ishan",
+      "lastName": "Lau",
+      "email": "ishan.lau9@demo.heyhr.sg",
+      "phone": "+0000000000",
+      "stdCode": "+65",
+      "personalEmail": null,
+      "entityName": "HeyHR Singapore Pte Ltd",
+      "dob": null,
+      "gender": "MALE",
+      "maritalStatus": null,
+      "languagePreference": null,
+      "nationality": null
+    },
+    "address": {
+      "employeeId": "8ed8762c-90fe-464a-b666-77b4d65a0806",
+      "userId": "34ed52e9-eac2-4ddc-be20-e2207376c46c",
+      "userAddressId": null,
+      "addressType": null,
+      "line1": null,
+      "line2": null,
+      "line3": null,
+      "line4": null,
+      "city": null,
+      "state": null,
+      "postal": null,
+      "country": null,
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "emergencyContact": {
+      "userEmergencyContactId": null,
+      "userId": "34ed52e9-eac2-4ddc-be20-e2207376c46c",
+      "relationship": null,
+      "relationshipCustom": null,
+      "name": null,
+      "phone": null,
+      "email": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "dependents": [],
+    "work": {
+      "employeeWorkId": "80340c4f-0729-4684-8d20-2ce7e17b1b5e",
+      "employmentLifecycle": {
+        "employmentStatusId": null,
+        "hireDate": "2026-03-30",
+        "employmentType": null,
+        "effectiveFrom": "2024-09-17",
+        "noticeDays": null,
+        "reasonForChange": "Imported from src/JSON/data/employee_work.json",
+        "probation": {
+          "months": null,
+          "status": null
+        }
+      },
+      "jobOrgAssignment": {
+        "departmentId": "42ceb478-ae21-4616-a969-8a70d9e5f64c",
+        "jobTitleId": "1fca860c-14ec-4800-a52f-4d26de498214",
+        "jobGradeId": "c35bd2f8-f63f-493d-ab5d-ef786c35fd25",
+        "primaryManagerId": null,
+        "dottedManagerIds": [],
+        "department": "Human Resources",
+        "jobTitle": "Finance Executive",
+        "grade": "G6",
+        "workLocation": null,
+        "primaryManager": null,
+        "dottedManagers": []
+      },
+      "costCenterProjectAllocation": [],
+      "payGroupAssignment": {
+        "payGroupName": "Monthly Payroll",
+        "cutOffDay": 0,
+        "payDayRule": "current",
+        "effectiveFrom": "2024-09-17"
+      },
+      "workCalendarAssignment": {
+        "calendarName": "Rotational 4 Week Pattern",
+        "calendarType": "ROTATIONAL",
+        "effectiveFrom": "2024-09-17",
+        "status": "Present"
+      },
+      "holidayCalendarAssignment": null,
+      "recentChangesTimeline": [
+        {
+          "title": "Employee profile updated",
+          "actor": "System",
+          "reason": "Record synchronization",
+          "effectiveDate": "2026-03-30"
+        }
+      ]
+    },
+    "pay": {
+      "year": 2026,
+      "baseSalary": null,
+      "recurringPay": [
+        {
+          "employeeRecurringPayId": "dce62177-36bc-4554-ac90-f6b0b1778eb5",
+          "payItemName": "Housing Allowance",
+          "amount": 350,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-09-17",
+          "effectiveTo": null
+        },
+        {
+          "employeeRecurringPayId": "f0af0b88-4b4b-4e5a-a4b5-756d6cb2aef7",
+          "payItemName": "Meal Allowance",
+          "amount": 100,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-09-17",
+          "effectiveTo": null
+        },
+        {
+          "employeeRecurringPayId": "06e6bca2-5b84-4129-afc7-96a75ccddccf",
+          "payItemName": "Transport Allowance",
+          "amount": 180,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-09-17",
+          "effectiveTo": null
+        },
+        {
+          "employeeRecurringPayId": "0a092633-a425-45a9-a4d1-07408bced19f",
+          "payItemName": "Basic Salary",
+          "amount": 4020,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-09-17",
+          "effectiveTo": null
+        }
+      ],
+      "recentChangesTimeline": [
+        {
+          "title": "Housing Allowance updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-09-17"
+        },
+        {
+          "title": "Meal Allowance updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-09-17"
+        },
+        {
+          "title": "Transport Allowance updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-09-17"
+        },
+        {
+          "title": "Basic Salary updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-09-17"
+        }
+      ]
+    },
+    "bank": {
+      "accounts": [
+        {
+          "bankAccountId": "52f2f304-169e-43bc-8023-074baae18d91",
+          "bankName": "UOB Bank",
+          "bankCode": "7375",
+          "branchCode": "001",
+          "accountNumberMasked": "******7538",
+          "swift": "DBSSSGSG",
+          "country": "SG",
+          "currency": "SGD",
+          "ifscCode": "",
+          "micrCode": "",
+          "cifNumber": "5B2UIJ",
+          "isActive": true,
+          "percentage": 100,
+          "createdAt": "2026-03-30T22:10:51.728Z",
+          "updatedAt": "2026-03-30T22:10:51.728Z"
+        }
+      ],
+      "recentChangesTimeline": [
+        {
+          "title": "Bank account active",
+          "actor": "System",
+          "reason": "UOB Bank",
+          "effectiveDate": "2026-03-30"
+        }
+      ]
+    },
+    "leave": {
+      "year": 2026,
+      "summary": {
+        "selectedYearOverview": true
+      },
+      "leaveTypes": [],
+      "leaveHistory": []
+    },
+    "claims": {
+      "year": 2026,
+      "summary": {
+        "approved": 0,
+        "pending": 0,
+        "remaining": 0
+      },
+      "claimTypes": [],
+      "claimHistory": []
+    },
+    "projects": {
+      "total": 8,
+      "items": [
+        {
+          "projectId": "028fc505-89f7-4d79-a7a9-c16289cd160a",
+          "projectCode": "PRJ-PAYMENT",
+          "projectName": "Payments",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "27cacb6f-f63e-44d3-8682-ee5ec2fcfad0",
+          "projectCode": "PRJ-REPORT",
+          "projectName": "Reports",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "4320c8ad-7c7c-4d59-86b2-decb34817599",
+          "projectCode": "PRJ-COMP",
+          "projectName": "Compliance",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "acdc7a59-3a6a-4664-8d3a-4539882af9ab",
+          "projectCode": "PRJ-ESS",
+          "projectName": "ESS Experience",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "d60ce00f-b6ae-489a-83c8-c8a2bd49f0ab",
+          "projectCode": "PRJ-INTG",
+          "projectName": "Integrations",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "8aea4150-e953-473f-b877-405527b2fad0",
+          "projectCode": "PRJ-AUTO",
+          "projectName": "Automation",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "00f2941b-00a1-403f-b7e6-b1679366de7c",
+          "projectCode": "PRJ-PAYROLL",
+          "projectName": "Payroll Engine",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "2bff9627-feee-47fd-a20a-fd64b517fd05",
+          "projectCode": "PRJ-HR-CORE",
+          "projectName": "HR Core",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        }
+      ]
+    }
+  },
+  {
+    "employee": {
+      "employeeId": "85c0b0f2-6976-4f69-8908-aaa4c4449598",
+      "employeeCode": "SGE1011",
+      "userId": "64f66187-96ca-40bd-b890-7cc7342d62c6",
+      "joiningDate": "1995-02-01T00:00:00.000Z",
+      "fullName": "Kiran Patel",
+      "preferredName": null,
+      "email": "kiran.patel11@demo.heyhr.sg",
+      "phone": "+0000000000",
+      "createdAt": "2026-03-30T21:12:16.778Z",
+      "updatedAt": "2026-03-30T21:12:16.778Z",
+      "homePhone": null
+    },
+    "userProfile": {
+      "userId": "64f66187-96ca-40bd-b890-7cc7342d62c6",
+      "firstName": "Kiran",
+      "lastName": "Patel",
+      "email": "kiran.patel11@demo.heyhr.sg",
+      "phone": "+0000000000",
+      "stdCode": "+65",
+      "personalEmail": null,
+      "entityName": "HeyHR Singapore Pte Ltd",
+      "dob": null,
+      "gender": "MALE",
+      "maritalStatus": null,
+      "languagePreference": null,
+      "nationality": null
+    },
+    "address": {
+      "employeeId": "85c0b0f2-6976-4f69-8908-aaa4c4449598",
+      "userId": "64f66187-96ca-40bd-b890-7cc7342d62c6",
+      "userAddressId": null,
+      "addressType": null,
+      "line1": null,
+      "line2": null,
+      "line3": null,
+      "line4": null,
+      "city": null,
+      "state": null,
+      "postal": null,
+      "country": null,
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "emergencyContact": {
+      "userEmergencyContactId": null,
+      "userId": "64f66187-96ca-40bd-b890-7cc7342d62c6",
+      "relationship": null,
+      "relationshipCustom": null,
+      "name": null,
+      "phone": null,
+      "email": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "dependents": [],
+    "work": {
+      "employeeWorkId": "9dc0a179-1d6c-47c0-bdb0-72dfcaa481e3",
+      "employmentLifecycle": {
+        "employmentStatusId": null,
+        "hireDate": "2026-03-30",
+        "employmentType": null,
+        "effectiveFrom": "2024-11-21",
+        "noticeDays": null,
+        "reasonForChange": "Imported from src/JSON/data/employee_work.json",
+        "probation": {
+          "months": null,
+          "status": null
+        }
+      },
+      "jobOrgAssignment": {
+        "departmentId": "95e0cd88-0bc8-40c8-97f0-e7d6ef358491",
+        "jobTitleId": "c313a0d1-a4ff-4654-9bbf-270496c6ea7b",
+        "jobGradeId": "10dd0bfe-74a7-4397-a303-03fb97252478",
+        "primaryManagerId": null,
+        "dottedManagerIds": [],
+        "department": "Product",
+        "jobTitle": "Sales Associate",
+        "grade": "G6",
+        "workLocation": null,
+        "primaryManager": null,
+        "dottedManagers": []
+      },
+      "costCenterProjectAllocation": [],
+      "payGroupAssignment": {
+        "payGroupName": "Bi-Weekly Payroll",
+        "cutOffDay": 0,
+        "payDayRule": "-1",
+        "effectiveFrom": "2024-11-21"
+      },
+      "workCalendarAssignment": {
+        "calendarName": "Standard 6 Day Week",
+        "calendarType": "FIXED",
+        "effectiveFrom": "2024-11-21",
+        "status": "Present"
+      },
+      "holidayCalendarAssignment": null,
+      "recentChangesTimeline": [
+        {
+          "title": "Employee profile updated",
+          "actor": "System",
+          "reason": "Record synchronization",
+          "effectiveDate": "2026-03-30"
+        }
+      ]
+    },
+    "pay": {
+      "year": 2026,
+      "baseSalary": null,
+      "recurringPay": [
+        {
+          "employeeRecurringPayId": "04021845-5e46-4b06-a0ab-c0970397c744",
+          "payItemName": "Meal Allowance",
+          "amount": 90,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-11-21",
+          "effectiveTo": null
+        },
+        {
+          "employeeRecurringPayId": "95654887-3a22-44ec-a91a-d519865208d1",
+          "payItemName": "Transport Allowance",
+          "amount": 120,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-11-21",
+          "effectiveTo": null
+        },
+        {
+          "employeeRecurringPayId": "b03a5e4c-becb-4962-b245-0c00eb1c8da1",
+          "payItemName": "Basic Salary",
+          "amount": 4150,
+          "prorationMode": "NONE",
+          "effectiveFrom": "2024-11-21",
+          "effectiveTo": null
+        }
+      ],
+      "recentChangesTimeline": [
+        {
+          "title": "Meal Allowance updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-11-21"
+        },
+        {
+          "title": "Transport Allowance updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-11-21"
+        },
+        {
+          "title": "Basic Salary updated",
+          "actor": "System",
+          "reason": "Recurring pay change",
+          "effectiveDate": "2024-11-21"
+        }
+      ]
+    },
+    "bank": {
+      "accounts": [
+        {
+          "bankAccountId": "d7c7410c-1183-47e0-bfb5-bccc608c9f4f",
+          "bankName": "UOB Bank",
+          "bankCode": "7375",
+          "branchCode": "001",
+          "accountNumberMasked": "******5049",
+          "swift": "DBSSSGSG",
+          "country": "SG",
+          "currency": "SGD",
+          "ifscCode": "",
+          "micrCode": "",
+          "cifNumber": "RVUW7O",
+          "isActive": true,
+          "percentage": 100,
+          "createdAt": "2026-03-30T22:10:51.728Z",
+          "updatedAt": "2026-03-30T22:10:51.728Z"
+        }
+      ],
+      "recentChangesTimeline": [
+        {
+          "title": "Bank account active",
+          "actor": "System",
+          "reason": "UOB Bank",
+          "effectiveDate": "2026-03-30"
+        }
+      ]
+    },
+    "leave": {
+      "year": 2026,
+      "summary": {
+        "selectedYearOverview": true
+      },
+      "leaveTypes": [],
+      "leaveHistory": []
+    },
+    "claims": {
+      "year": 2026,
+      "summary": {
+        "approved": 0,
+        "pending": 0,
+        "remaining": 0
+      },
+      "claimTypes": [],
+      "claimHistory": []
+    },
+    "projects": {
+      "total": 8,
+      "items": [
+        {
+          "projectId": "028fc505-89f7-4d79-a7a9-c16289cd160a",
+          "projectCode": "PRJ-PAYMENT",
+          "projectName": "Payments",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "27cacb6f-f63e-44d3-8682-ee5ec2fcfad0",
+          "projectCode": "PRJ-REPORT",
+          "projectName": "Reports",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "4320c8ad-7c7c-4d59-86b2-decb34817599",
+          "projectCode": "PRJ-COMP",
+          "projectName": "Compliance",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "acdc7a59-3a6a-4664-8d3a-4539882af9ab",
+          "projectCode": "PRJ-ESS",
+          "projectName": "ESS Experience",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "d60ce00f-b6ae-489a-83c8-c8a2bd49f0ab",
+          "projectCode": "PRJ-INTG",
+          "projectName": "Integrations",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "8aea4150-e953-473f-b877-405527b2fad0",
+          "projectCode": "PRJ-AUTO",
+          "projectName": "Automation",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "00f2941b-00a1-403f-b7e6-b1679366de7c",
+          "projectCode": "PRJ-PAYROLL",
+          "projectName": "Payroll Engine",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        },
+        {
+          "projectId": "2bff9627-feee-47fd-a20a-fd64b517fd05",
+          "projectCode": "PRJ-HR-CORE",
+          "projectName": "HR Core",
+          "progressPercent": null,
+          "totalTasks": null,
+          "completedTasks": null,
+          "hours": null
+        }
+      ]
+    }
+  }
+]
