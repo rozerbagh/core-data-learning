@@ -40,7 +40,20 @@ class ConnectionManager:
 
 manager = ConnectionManager()
 
-@app.on_event("startup")
-async def startup_event():
-    app.state.stop_event = asyncio.Event()
-    app.state.ticker_task = asyncio.create_task(ticker_loop(app.state.stop_event))
+@app.websocket("/ws/{client_id}")
+async def websocket_endpoint(websocket: WebSocket, client_id: str):
+    await manager.connect(client_id, websocket)
+
+    try:
+        while True:
+            data = await websocket.receive_text()
+            print(data)
+
+            # Echo back
+            await websocket.send_text(f"Received: {data}")
+
+            # Or broadcast to all clients
+            await manager.broadcast({"client": client_id, "message": data})
+
+    except WebSocketDisconnect:
+        await manager.disconnect(client_id)

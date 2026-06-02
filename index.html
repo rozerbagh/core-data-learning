@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebSocket Client</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        color: #222;
+      }
+
+      .container {
+        max-width: 760px;
+        margin: 40px auto;
+        padding: 24px;
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+      }
+
+      h1 {
+        margin-top: 0;
+        font-size: 24px;
+      }
+
+      p {
+        color: #555;
+      }
+
+      .section {
+        margin-top: 20px;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      input,
+      textarea,
+      button {
+        font: inherit;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+      }
+
+      textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      .row {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 12px;
+      }
+
+      button {
+        padding: 10px 16px;
+        border: 1px solid #ccc;
+        background: #f0f0f0;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      button:disabled {
+        cursor: not-allowed;
+        opacity: 0.6;
+      }
+
+      .status {
+        margin-top: 12px;
+        font-size: 14px;
+      }
+
+      .log {
+        margin-top: 12px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        background: #fafafa;
+        max-height: 360px;
+        overflow: auto;
+        padding: 12px;
+      }
+
+      .entry {
+        padding: 10px 0;
+        border-bottom: 1px solid #e5e5e5;
+      }
+
+      .entry:last-child {
+        border-bottom: 0;
+      }
+
+      .entry-header {
+        font-size: 12px;
+        color: #666;
+        margin-bottom: 6px;
+      }
+
+      .entry pre {
+        margin: 0;
+        white-space: pre-wrap;
+        word-break: break-word;
+        font-family: monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <h1>WebSocket Client</h1>
+      <p>
+        Connect to <code>ws://localhost:4003</code>, send messages, and view
+        responses.
+      </p>
+
+      <section class="section">
+        <label for="ws-url">WebSocket URL</label>
+        <input
+          id="ws-url"
+          type="text"
+          value="ws://localhost:4003"
+          spellcheck="false"
+        />
+
+        <div class="row">
+          <button id="connect-btn" type="button">Connect</button>
+          <button id="disconnect-btn" type="button" disabled>Disconnect</button>
+        </div>
+
+        <div class="status">
+          <strong id="status-text">Disconnected</strong>
+          <span id="message-count"> | Messages: 0</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <label for="payload">Message</label>
+        <textarea id="payload" spellcheck="false">
+{
+  "type": "ping",
+  "message": "hello"
+}</textarea
+        >
+
+        <div class="row">
+          <button id="send-btn" type="button" disabled>Send</button>
+          <button id="clear-btn" type="button">Clear Log</button>
+        </div>
+      </section>
+
+      <section class="section">
+        <label>Log</label>
+        <div class="log" id="log">
+          <div id="empty-state">No messages yet.</div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const statusText = document.getElementById("status-text");
+      const messageCount = document.getElementById("message-count");
+      const log = document.getElementById("log");
+      const emptyState = document.getElementById("empty-state");
+      const wsUrlInput = document.getElementById("ws-url");
+      const payloadInput = document.getElementById("payload");
+      const connectBtn = document.getElementById("connect-btn");
+      const disconnectBtn = document.getElementById("disconnect-btn");
+      const sendBtn = document.getElementById("send-btn");
+      const clearBtn = document.getElementById("clear-btn");
+
+      let socket = null;
+      let receivedCount = 0;
+
+      function updateControls(isConnected, isConnecting) {
+        connectBtn.disabled = isConnected || isConnecting;
+        disconnectBtn.disabled =
+          !socket || socket.readyState === WebSocket.CLOSED;
+        sendBtn.disabled = !isConnected;
+      }
+
+      function setStatus(text) {
+        statusText.textContent = text;
+      }
+
+      function formatPayload(value) {
+        if (typeof value !== "string") {
+          return JSON.stringify(value, null, 2);
+        }
+
+        try {
+          return JSON.stringify(JSON.parse(value), null, 2);
+        } catch {
+          return value;
+        }
+      }
+
+      function addLogEntry(type, payload) {
+        if (type === "received") {
+          receivedCount += 1;
+          messageCount.textContent = ` | Messages: ${receivedCount}`;
+        }
+
+        if (emptyState) {
+          emptyState.remove();
+        }
+
+        const entry = document.createElement("div");
+        entry.className = "entry";
+
+        const header = document.createElement("div");
+        header.className = "entry-header";
+        header.textContent = `${type.toUpperCase()} • ${new Date().toLocaleTimeString()}`;
+
+        const body = document.createElement("pre");
+        body.textContent = formatPayload(payload);
+
+        entry.append(header, body);
+        log.prepend(entry);
+      }
+
+      function clearLog() {
+        receivedCount = 0;
+        messageCount.textContent = " | Messages: 0";
+        log.innerHTML = '<div id="empty-state">No messages yet.</div>';
+      }
+
+      function connect() {
+        const url = wsUrlInput.value.trim();
+        if (!url) {
+          addLogEntry("error", "WebSocket URL is required.");
+          return;
+        }
+
+        if (socket && socket.readyState === WebSocket.OPEN) {
+          socket.close(1000, "Opening a new connection.");
+        }
+
+        setStatus("Connecting...");
+        updateControls(false, true);
+        addLogEntry("system", `Connecting to ${url}`);
+
+        socket = new WebSocket(url);
+
+        socket.addEventListener("open", () => {
+          setStatus("Connected");
+          updateControls(true, false);
+          addLogEntry("system", `Connected to ${url}`);
+        });
+
+        socket.addEventListener("message", (event) => {
+          addLogEntry("received", event.data);
+        });
+
+        socket.addEventListener("error", () => {
+          setStatus("Error");
+          updateControls(false, false);
+          addLogEntry("error", "A WebSocket error occurred.");
+        });
+
+        socket.addEventListener("close", (event) => {
+          setStatus("Disconnected");
+          updateControls(false, false);
+          addLogEntry(
+            "system",
+            `Connection closed (code: ${event.code}${event.reason ? `, reason: ${event.reason}` : ""})`,
+          );
+        });
+      }
+
+      function disconnect() {
+        if (!socket) {
+          return;
+        }
+
+        socket.close(1000, "Disconnected from UI.");
+      }
+
+      function sendMessage() {
+        if (!socket || socket.readyState !== WebSocket.OPEN) {
+          addLogEntry("error", "Cannot send message while disconnected.");
+          return;
+        }
+
+        const payload = payloadInput.value;
+        socket.send(payload);
+        addLogEntry("sent", payload);
+      }
+
+      connectBtn.addEventListener("click", connect);
+      disconnectBtn.addEventListener("click", disconnect);
+      sendBtn.addEventListener("click", sendMessage);
+      clearBtn.addEventListener("click", clearLog);
+
+      clearLog();
+      updateControls(false, false);
+    </script>
+  </body>
+</html>
